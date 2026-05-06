@@ -2,7 +2,7 @@
  * Class Pelicula
  */
 import java.util.ArrayList;
-// Subclase Pelicula que extiende de ContenidoAudiovisual
+
 public class Pelicula extends ContenidoAudiovisual {
     private String estudio;
     private ArrayList<Actor> actores = new ArrayList<>();
@@ -28,7 +28,7 @@ public class Pelicula extends ContenidoAudiovisual {
         System.out.println("Género: " + getGenero());
         System.out.println("Estudio: " + estudio);
         
-        // El toque final para ver la relación
+        
         System.out.println("Cantidad de actores: " + actores.size());
         System.out.println();
     }
